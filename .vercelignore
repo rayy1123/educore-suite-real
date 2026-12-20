@@ -1,0 +1,16 @@
+/node_modules
+/.next
+/out
+/build
+/marketing
+/storage
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache
+.vercel
+.env
+.env*
+*.mp4
+*.pdf
+*.tsbuildinfo

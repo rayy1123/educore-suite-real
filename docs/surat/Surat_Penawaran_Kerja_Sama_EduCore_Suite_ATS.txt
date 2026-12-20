@@ -1,0 +1,55 @@
+SURAT PENAWARAN KERJA SAMA & LISENSI SISTEM
+PLATFORM EDUCORE-SUITE — SMK NEGERI 64 JAKARTA
+
+Nomor: [Nomor Surat]
+Lampiran: 1 (Satu) Berkas Proposal Penawaran & Estimasi Daftar Harga
+Perihal: Penawaran Implementasi & Lisensi Platform EduCore-Suite
+Tanggal: Jakarta, 9 Desember 2026
+
+Kepada Yth.
+Bapak/Ibu Kepala SMK Negeri 64 Jakarta
+di Tempat
+
+Dengan hormat,
+
+Perkenalkan, saya Rayvanes Arrasyid, penggagas sekaligus pengembang utama EduCore-Suite dan siswa SMK Negeri 64 Jakarta. Melalui surat ini, saya mengajukan penawaran resmi terkait implementasi dan lisensi penggunaan platform EduCore-Suite sebagai sistem manajemen sekolah terintegrasi bagi SMK Negeri 64 Jakarta.
+
+EduCore-Suite dibangun dengan standar arsitektur perangkat lunak modern untuk menyatukan pengelolaan kesiswaan, kedisiplinan (E-Poin), absensi QR per kelas, ujian berbasis komputer (CBT), E-Jurnal, E-Rapor, hingga persuratan digital dalam satu ekosistem aman berbasis Role-Based Access Control (RBAC).
+
+Ringkasan Modul yang Ditawarkan:
+1. Dashboard & Analytics — pusat pemantauan aktivitas akademik, absensi, dan disiplin secara real-time.
+2. Student Management — pengelolaan data induk peserta didik, wali murid, dan impor massal.
+3. Teacher Management — pengelolaan data pendidik, tenaga kependidikan, serta penugasan 7–13 mata pelajaran.
+4. Class Management (CRUD) — pengelolaan rombongan belajar, anggota kelas, serta penempatan wali kelas.
+5. E-Poin & Banding Siswa — pencatatan prestasi, pelanggaran, eskalasi SP otomatis, serta pengajuan banding siswa.
+6. QR-Based Class Attendance — pencatatan kehadiran per kelas via pemindaian QR dan rincian kelas terbanyak.
+7. Computer Based Test (CBT) — ujian berbasis komputer dengan timer server, auto-save, dan anti-cheat telemetry.
+8. E-Jurnal — pencatatan kegiatan belajar mengajar harian beserta verifikasi pengawas.
+9. E-Rapor — agregasi nilai terbobot otomatis dan penerbitan rapor berformat PDF resmi.
+10. E-Surat & Rekap Dropzone — administrasi persuratan digital dan pengisian data massal via tarik-lepas CSV/XLSX.
+
+Maksud Penawaran & Tahapan Kerja Sama:
+1. Memberikan jadwal presentasi dan demonstrasi langsung platform EduCore-Suite kepada Kepala Sekolah beserta jajaran manajemen.
+2. Melakukan evaluasi teknis terhadap kesesuaian fitur, keamanan informasi, dan kebutuhan operasional sekolah.
+3. Menyepakati paket lisensi berbayar (uji coba terbatas, langganan tahunan SaaS, atau lisensi penuh) sebagaimana terlampir pada berkas proposal.
+4. Melaksanakan fase pilot implementation pada kelas percontohan sebelum aktivasi menyeluruh dan peresmian penggunaan di lingkungan SMK Negeri 64 Jakarta.
+
+Skema Lisensi & Estimasi Investasi:
+1. Paket Uji Coba Terbatas (Pilot 1 Bulan): estimasi Rp 1.500.000 – Rp 2.500.000 untuk evaluasi pada kelas percontohan.
+2. Paket Lisensi Sekolah Tahunan (SaaS): estimasi Rp 12.000.000 – Rp 18.000.000 / tahun mencakup seluruh modul, hosting, backup harian, dan pemeliharaan.
+3. Paket Lisensi Penuh & Kustomisasi: estimasi Rp 25.000.000 – Rp 40.000.000 (implementasi awal) + Rp 4.000.000 – Rp 6.000.000 / tahun pemeliharaan.
+
+Seluruh skema biaya tersebut bersifat acuan dan terbuka untuk disesuaikan melalui diskusi bersama pihak sekolah sesuai ruang lingkup modul yang dipilih. Atas perhatian dan kesempatan yang Bapak/Ibu berikan, saya ucapkan terima kasih.
+
+Hormat saya,
+
+Rayvanes Arrasyid
+Penggagas & Pengembang Utama EduCore-Suite
+Siswa SMK Negeri 64 Jakarta
+
+Tembusan:
+1. Wakil Kepala Sekolah Bidang Kesiswaan.
+2. Wakil Kepala Sekolah Bidang Kurikulum.
+3. Wakil Kepala Sekolah Bidang Hubungan Masyarakat (Humas).
+4. Kepala Subbagian Tata Usaha (Kasubbag TU).
+5. Arsip.
